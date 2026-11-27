@@ -1,0 +1,6 @@
+@extends('layouts.app')
+@section('content')
+<div>
+    <h2 >Selamat Datang Di Dashboard Petugas</h2>
+</div>
+@endsection
